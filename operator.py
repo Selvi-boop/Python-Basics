@@ -1,0 +1,9 @@
+a=4.0
+b=5
+Print(a+b)
+Print(a-b)
+Print(a*b)
+Print(a/b)
+Print(a%b)
+Print(a**b)
+Print(a//b)
